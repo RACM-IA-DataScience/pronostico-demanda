@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Pronóstico de la Demanda" width="100%" />
+</p>
+
 # 🏭 Proyecto Integrador 3 — Sistema Unificado de Pronóstico de la Demanda (Grupo Collins)
 
 **Autor:** Roberto Alejandro Chagra Martínez  
